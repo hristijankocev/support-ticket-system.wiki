@@ -55,6 +55,7 @@ The **Support Ticket System** is built using the following technologies:
   - [Laravel 10](https://laravel.com/docs/10.x/documentation) (PHP Framework) for server-side logic.
   - [SQLite](https://www.sqlite.org/index.html) for the database to store user accounts, ticket information, notifications and comments.
   - Authentication and authorization are implemented using the [Laravel Breeze starter kit](https://github.com/laravel/breeze).
+  - Notifications system - made using the [built-in notification ecosystem](https://laravel.com/docs/10.x/notifications) in Laravel
 
 - **Frontend**:
   - [Laravel Blade](https://laravel.com/docs/10.x/blade)  user interface.
