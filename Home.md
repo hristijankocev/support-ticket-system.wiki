@@ -73,7 +73,7 @@ The **Support Ticket System** is built using the following technologies:
 - `git clone https://github.com/hristijankocev/support-ticket-system`
 - `cd ./support-ticket-system/src`
 - `cp .env.example .env`
-- `docker compose up -d --build`
+- `docker compose up -d`
 - `docker exec SupportTicketSystem_php php artisan migrate:fresh --seed`
 - go to `localhost:8080` and explore ☺
 
