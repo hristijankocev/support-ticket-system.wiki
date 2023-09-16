@@ -67,4 +67,13 @@ The **Support Ticket System** is built using the following technologies:
 - **Version Control**:
   - Git and GitHub for version control and collaboration among developers.
 
+## Usage:
+
+- `git clone https://github.com/hristijankocev/support-ticket-system`
+- `cd ./support-ticket-system/src`
+- `cp .env.example .env`
+- `docker compose up -d --build`
+- `docker exec SupportTicketSystem_php php artisan migrate:fresh --seed`
+- go to `localhost:8080` and explore ☺
+
 The **Support Ticket System** project aims to enhance customer support operations, improve ticket resolution times, and provide a seamless experience for users, agents, and administrators involved in support activities.
