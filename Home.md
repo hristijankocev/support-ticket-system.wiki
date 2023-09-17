@@ -75,6 +75,14 @@ The **Support Ticket System** is built using the following technologies:
 - `cp .env.example .env`
 - `docker compose up -d`
 - `docker exec SupportTicketSystem_php php artisan migrate:fresh --seed`
+  - this command will create the tables and seed the database with predefined users, tickets and categories
+    - admin user:
+      - email: hko@admin.com
+      - password: password
+    - agent user:
+      - email: johndoe@agent.com
+      - password: password
+    - as for a regular user, you can use any of the seeded ones (all of them have password as the password) or register a new one
 - go to `localhost:8080` and explore ☺
 
 The **Support Ticket System** project aims to enhance customer support operations, improve ticket resolution times, and provide a seamless experience for users, agents, and administrators involved in support activities.
